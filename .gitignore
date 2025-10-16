@@ -1,0 +1,270 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Alembic
+alembic/versions/*.py
+!alembic/versions/__init__.py
+
+# Uploads
+uploads/
+temp/
+static/uploads/
+
+# Documentation
+docs/_build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# Node modules (if any frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Frontend web app
+web-app/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+.docker-compose/
+
+# Docker build artifacts
+*.tar.gz
+*.zip
+
+# Docker containers and images
+*.container
+*.image
+
+# Docker volumes
+*_data/
+
+# Makefile generated files
+*.mk~
+
+# Coverage reports
+.coverage*
+coverage.xml
+.coverage.*
+
+# MyPy cache
+.mypy_cache/
+
+# Black cache
+.black_cache/
+
+# Isort cache
+.isort_cache/
+
+# Flake8 cache
+.flake8_cache/
+
+# Debugging files
+*.pdb
+*.pkl
+
+# OS generated files
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs_vista.db
+
+# Temporary files
+.tmp/
+.temp/
+
+# Cache directories
+.cache/
+*/.cache/
+
+# Local configuration files
+*.local
+config/local.*
+
+# Build artifacts
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Editor backup files
+*.orig
+*.rej
+*.~
+#*#
+
+# Sentry crash reporting
+.sentryclirc
+
+# Profiling data
+.prof
+.pstats
+
+# Type checking
+.pyre/
+.pytype/
+
+# IPython
+.ipynthist/
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Vim
+*.swp
+*.swo
+.vimrc
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+/etc/emacs/saves/
+
+# Thumbnails
+._*
+
+# Logs
+*.log.*
+*log
+
+# Runtime data
+.pid
+*.pid
+
+# SQLite databases
+*.db-shm
+*.db-wal
+
+# Redis dump
+dump.rdb
+
+# MinIO data (when running locally)
+.minio.sys/
+
+# Test results
+test-results/
+test_*.xml
+*.test.js
+*.test.jsx
+*.test.ts
+*.test.tsx
+
+# Swagger UI
+swagger-ui/
+
+# Postman collections
+*.postman_collection.json
+
+# API documentation
+*.apib
+*.raml
+*.yaml
+
+# Memory profiling
+*.prof
+*.mprof
+
+# Shell history
+.bash_history
+.zsh_history
+
+# SSH keys
+*.pem
+*.key
+id_rsa
+id_dsa
+*.pub
+
+# Certificates
+*.crt
+*.csr
+*.p12
+
+# Explicitly track important server scripts (ensure they are NOT ignored)
+!scripts/
+scripts/__pycache__/
+scripts/*.pyc
+scripts/*.pyo
+scripts/*~

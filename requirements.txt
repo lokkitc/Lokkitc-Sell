@@ -1,0 +1,222 @@
+# Core FastAPI and ASGI
+fastapi
+uvicorn[standard]
+gunicorn
+
+# Database and ORM
+sqlalchemy
+asyncpg
+psycopg2-binary
+alembic
+
+# Redis and Caching
+redis
+aioredis
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+bcrypt
+
+# HTTP Client
+httpx
+aiohttp
+
+# Data Validation and Serialization
+pydantic
+pydantic-settings
+email-validator
+
+# Date and Time
+python-dateutil
+pytz
+
+# File Upload and Processing
+aiofiles
+pillow
+
+# Object Storage (MinIO/S3)
+minio
+boto3
+botocore
+
+# Payment Processing
+stripe
+paypal-checkout-serversdk
+
+# Task Queue and Background Jobs
+celery
+kombu
+
+# Monitoring and Logging
+structlog
+rich
+sentry-sdk[fastapi]
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+faker
+factory-boy
+
+# Development Tools
+black
+isort
+flake8
+mypy
+pre-commit
+
+# Database Testing
+pytest-postgresql
+sqlalchemy-utils
+
+# Configuration and Environment
+python-dotenv
+dynaconf
+
+# API Documentation
+swagger-ui-bundle
+
+# Rate Limiting
+slowapi
+
+# CORS and Middleware
+starlette
+
+# JSON Web Tokens
+PyJWT
+
+# Image Processing and Thumbnails
+wand
+
+# CSV/Excel Processing
+pandas
+openpyxl
+
+# WebSocket Support
+websockets
+
+# Prometheus Metrics
+prometheus-client
+prometheus-fastapi-instrumentator
+
+# Database Connection Pooling
+SQLAlchemy-Utils
+
+# Email Sending
+fastapi-mail
+aiosmtplib
+
+# Currency and Localization
+babel
+forex-python
+
+# Game API Integration
+steam
+
+# Backup and Migration Tools
+# pg-dump - removed (not available as pip package)
+
+# Performance and Optimization
+asyncio-throttle
+tenacity
+
+# Development and Debug
+debugpy
+ipython
+
+# Code Quality
+pylint
+bandit
+
+# Type Checking
+types-redis
+types-requests
+types-python-dateutil
+
+# Async Database Drivers
+databases[postgresql]
+
+# Password Strength Validation
+password-strength
+
+# Phone Number Validation
+phonenumbers
+
+# Country and Currency Data
+pycountry
+
+# API Rate Limiting and Throttling
+limits
+
+# Health Check Endpoints
+healthcheck
+
+# Background Tasks
+arq
+
+# Message Queue Alternative
+dramatiq
+
+# Configuration Validation
+cerberus
+
+# Time Zone Handling
+tzlocal
+
+# Internationalization
+# flask-babel - removed (not needed for FastAPI)
+
+# API Versioning
+fastapi-versioning
+
+# Database Migrations Testing
+alembic-utils
+
+# Security Headers
+secure
+
+# Request ID Tracking
+asgi-correlation-id
+
+# OpenAPI Extensions
+fastapi-pagination
+
+# WebSocket Authentication
+fastapi-users[sqlalchemy]
+
+# Social Authentication
+authlib
+
+# QR Code Generation
+qrcode[pil]
+
+# Barcode Generation
+python-barcode[images]
+
+# PDF Generation
+reportlab
+weasyprint
+
+# Excel Reports
+xlsxwriter
+
+# API Documentation Templates
+fastapi-utils
+
+# Request/Response Logging
+# fastapi-logging - removed (use structlog instead)
+
+# Database Seeding
+mimesis
+
+# Performance Monitoring
+py-spy
+
+# Memory Profiling
+memory-profiler
+
+# Load Testing
+locust
